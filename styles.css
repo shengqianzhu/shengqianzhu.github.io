@@ -364,6 +364,31 @@ h3 {
   color: var(--muted);
 }
 
+.supervisor-link {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+  padding: 1px 6px 2px;
+  border-bottom: 2px solid var(--teal);
+  background: rgba(164, 214, 94, 0.24);
+  color: var(--teal);
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.supervisor-link::after {
+  content: "\2197";
+  font-size: 0.8em;
+  line-height: 1;
+}
+
+.supervisor-link:hover,
+.supervisor-link:focus-visible {
+  background: var(--lime);
+  color: var(--ink);
+  text-decoration: none;
+}
+
 .research-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
